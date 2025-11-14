@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Gaming",
+    "price": 999.99,
+    "description": "High-performance laptop for work and gaming with RTX 4060",
+    "category": "Electronics",
+    "stock": 15,
+    "image": "/images/laptop.jpg",
+    "specs": ["Intel i7", "16GB RAM", "1TB SSD", "RTX 4060"]
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Pro",
+    "price": 699.99,
+    "description": "Latest smartphone with advanced camera and 5G",
+    "category": "Electronics",
+    "stock": 25,
+    "image": "/images/smartphone.jpg",
+    "specs": ["6.7 inch", "128GB Storage", "5G", "48MP Camera"]
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "price": 149.99,
+    "description": "Wireless noise-cancelling headphones with 30h battery",
+    "category": "Electronics",
+    "stock": 30,
+    "image": "/images/headphones.jpg",
+    "specs": ["Noise Cancelling", "30h Battery", "Bluetooth 5.0"]
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 249.99,
+    "description": "Feature-rich smartwatch with health monitoring",
+    "category": "Electronics",
+    "stock": 20,
+    "image": "/images/smartwatch.jpg",
+    "specs": ["Heart Rate Monitor", "GPS", "7-day Battery"]
+  }
+]

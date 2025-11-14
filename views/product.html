@@ -1,0 +1,12 @@
+<div class="product-detail">
+    <h2><%= product.name %></h2>
+    <p class="price">$<%= product.price %></p>
+    <p class="category">Category: <%= product.category %></p>
+    <p class="description"><%= product.description %></p>
+    <p class="stock">Available: <%= product.stock %> units</p>
+    
+    <div class="actions">
+        <a href="/" class="btn">Back to Products</a>
+        <a href="/api/products/<%= product.id %>" class="btn btn-secondary" target="_blank">View API Response</a>
+    </div>
+</div>

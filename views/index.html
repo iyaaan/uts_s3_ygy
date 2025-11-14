@@ -1,0 +1,15 @@
+<h2>Our Products</h2>
+<div class="products-grid">
+    <% products.forEach(product => { %>
+        <div class="product-card">
+            <h3><a href="/product/<%= product.id %>"><%= product.name %></a></h3>
+            <p class="price">$<%= product.price %></p>
+            <p class="description"><%= product.description %></p>
+            <p class="stock">Stock: <%= product.stock %></p>
+            <div class="links">
+                <a href="/product/<%= product.id %>" class="btn">View Details</a>
+                <a href="/api/products/<%= product.id %>" class="btn btn-secondary" target="_blank">API</a>
+            </div>
+        </div>
+    <% }); %>
+</div>

@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "products": [
+      {
+        "productId": 1,
+        "quantity": 1
+      },
+      {
+        "productId": 3,
+        "quantity": 2
+      }
+    ],
+    "total": 1299.97,
+    "status": "completed",
+    "createdAt": "2024-01-15T10:30:00Z"
+  }
+]
