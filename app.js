@@ -4,8 +4,8 @@ const publicRoutes = require('./routes/public');
 const apiRoutes = require('./routes/api');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
-const HOST = process.env.HOST || '0.0.0.0'; // Tambah ini
+const PORT = process.env.PORT || 3001; // DEFAULT KE 3001
+const HOST = process.env.HOST || '0.0.0.0';
 
 // Middleware
 app.use(express.json());
@@ -60,23 +60,10 @@ app.use((req, res) => {
   }
 });
 
-// Update bagian listen
 app.listen(PORT, HOST, () => {
-  console.log(`🚀 Server is running on:`);
+  console.log(`🚀 SERVER BERHASIL DIJALANKAN!`);
   console.log(`📍 Local: http://localhost:${PORT}`);
-  console.log(`🌐 Network: http://${getIPAddress()}:${PORT}`);
-  console.log(`🔗 External: Use ngrok/cloudflare tunnel for public access`);
+  console.log(`🌐 Network: http://192.168.1.2:${PORT}`);
+  console.log(`🔗 Share: http://192.168.1.2:${PORT}/share`);
+  console.log(`⏹️  Press Ctrl+C to stop`);
 });
-
-// Function untuk mendapatkan IP address
-function getIPAddress() {
-  const interfaces = require('os').networkInterfaces();
-  for (const interfaceName in interfaces) {
-    for (const interface of interfaces[interfaceName]) {
-      if (interface.family === 'IPv4' && !interface.internal) {
-        return interface.address;
-      }
-    }
-  }
-  return 'localhost';
-}
